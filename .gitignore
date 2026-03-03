@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Scraper output (CSV data files)
+gmaps_scraper/output/
+
+# Temp files
+scraper_instructions_text.txt
+*.log
+
+# Claude session data
+.claude/
